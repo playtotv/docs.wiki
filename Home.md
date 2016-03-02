@@ -68,7 +68,7 @@ Follow this thread if you are running into issues -
 [Trouble shooting Growbox.](http://www.reddit.com/r/showbox/comments/2xeiwi/growbox_a_solution_for_not_being_able_to_cast/)
 
 ##Device Detection
-If you are facing issues in detecting your media device, please try rebooting your router, media device, and phone. This usually resolves the problem.
+If you are facing issues in detecting your media device, please try rebooting your router, media device, and phone. This usually resolves the problem. Make sure UPnP or mutlticast setting is enable in your router settings. Alternatively some router have an option "Filter Multicast" which should be disabled.
 
 ###Roku
 <ol>
@@ -83,6 +83,8 @@ If you are facing issues in detecting your media device, please try rebooting yo
 
 Roku devices only support MP4 formatted files as part of remote streaming, this is a Roku limitation - can you convert these files into MP4 or record them in that format for you to successfully stream to Roku.
 
+A common problem on Roku with local content is only video is being displayed but no sound. Videos on the phone might be using an audio codec that is not supported by Roku. Make sure the audio is in AAC or MP3, your phone should provide a setting you might be able to configure.
+
 ###Chromecast
 If you are having difficulty detecting your chromecast, reboot it by unplugging from power and plugging it back in. If this still does not work, hold the reset button on the device for 30 seconds to factory reset and go back through the setup with the chromecast app.
 
@@ -93,3 +95,15 @@ Lastly, if you have a multi-band router, disable the 5ghz band as Chromecast som
 If your router is old (more than two years) it may not be compatible with Chromecast and streaming. Consider upgrading to a newer device.
 
 Chromecast does not support MKV.
+
+###Apple-TV
+If you are having trouble casting to your Apple TV, first check if there is a sharing password. If so, remove it and try again. Also, try rebooting the device as well.
+
+Apple TV halts after sometime and resumes. This is a problem with some of the Apple TV models that they halt after a 1min of video playback. Though we could not find the cause of the issue, we introduced a fallback scheme to recover from it. The good news is it mostly happens only once irrespective of the length of the video.
+
+We only support Apple TV but not Airplay devices as those devices are protected by AppleTV encryption and they license it to hardware makers.
+
+Apple TV does not support MKV.
+
+###Samsung
+Make sure in your Samsung setting, Nearyby devices is enabled for all apps. You will have to restart the app one you enable it.
