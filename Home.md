@@ -14,7 +14,7 @@ PlayTo lite is the free version of the application. We recommend you to try Play
 ###Tap on the PlayTo Icon:
 Tap on PlayTo icon to launch the application. If your Android phone/tablet has no WiFi connection available a pop-up will help you connect. </li>
 
-###Device Detection
+###Device Detection From PlayTo
 After successful WiFi connection the app would search for all the connected devices. If a supported device is found, a notification is displayed and is set as the active device.</li>
 <ul>
 <li>If more than one device is found then click on the PlayTo button at the top right to select the device you want to make active. You can press and hold the device to make the device active always.
@@ -66,3 +66,30 @@ Note that MX Player needs to be uninstalled.
 
 Follow this thread if you are running into issues - 
 [Trouble shooting Growbox.](http://www.reddit.com/r/showbox/comments/2xeiwi/growbox_a_solution_for_not_being_able_to_cast/)
+
+##Device Detection
+If you are facing issues in detecting your media device, please try rebooting your router, media device, and phone. This usually resolves the problem.
+
+###Roku
+<ol>
+<li>Install our PlayTo channel from [Roku channel](http://www.roku.com/channels#!details/17846/playto) store. </li>
+<li>Launch PlayTo on your phone/tablet.</li>
+<li>Wait till it finds the Roku device and make sure it is the active device using the top right button.</li>
+<li>Visit any of the online channels, say Youtube.</li>
+<li>Select a video and make sure it plays locally on the device in a fullscreen.</li>
+<li> Now click on the yellow flashing PlayTo button on the top or right.</li>
+<li>Your Roku should pick up the video and play.</li>
+</ol>
+
+Roku devices only support MP4 formatted files as part of remote streaming, this is a Roku limitation - can you convert these files into MP4 or record them in that format for you to successfully stream to Roku.
+
+###Chromecast
+If you are having difficulty detecting your chromecast, reboot it by unplugging from power and plugging it back in. If this still does not work, hold the reset button on the device for 30 seconds to factory reset and go back through the setup with the chromecast app.
+
+Ensure Google Play Services app is updated and you are signed in.
+
+Lastly, if you have a multi-band router, disable the 5ghz band as Chromecast sometimes hates to see two different signaled networks. Also, go into the settings of your router to turn off any multi-cast filtering that might be in place.
+
+If your router is old (more than two years) it may not be compatible with Chromecast and streaming. Consider upgrading to a newer device.
+
+Chromecast does not support MKV.
