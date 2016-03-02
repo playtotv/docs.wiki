@@ -37,3 +37,11 @@ While the audio/video is playing on TV you have an option to continue playing on
 
 ###Playing your Queue or Phone/Tablet media 
 Queued up media files can be played using your TV, XBox or P3 remote.
+
+##Troubleshooting PlayTo
+If you're experiencing issues when using PlayTo, try to follow these few simple steps to see if they will help you before contacting support.
+<ol>
+<li>If you have multiple routers on your network, make sure that your Android device and casting destination are connected to the same one.</li>
+<li>Make sure you have no network bottlenecks, such as other devices, that might be slowing your network down.</li>
+<li>Reboot your device, casting location if local and your wireless router.</li>
+</ol>
