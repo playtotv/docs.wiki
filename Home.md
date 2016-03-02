@@ -1,14 +1,26 @@
 # Welcome to PlayTo Help Documentation
 
 ##Table of contents
-* [What is PlayTo](#what-is-playto)
-* [Refunds](#refunds)
-* [PlayTo vs PlayTo Lite](#playto-lite-vs-playto)
-* [How to get PlayTo or PlayTo Lite working](#how-to-get-playto-or-playto-lite-working)
-* [Troubleshooting PlayTo](#troubleshooting-playto)
-* [Showbox App and PlayTo integration](#showbox-app-and-playto-integration)
-* [Device Detection](#device-detection)
-* [Support for online channels](#support-for-online-channels)
+1. [What is PlayTo](#what-is-playto)
+2. [Refunds](#refunds)
+3. [PlayTo vs PlayTo Lite](#playto-lite-vs-playto)
+4. [How to get PlayTo or PlayTo Lite working](#how-to-get-playto-or-playto-lite-working)
+    * Tap on the PlayTo Icon
+    * Device Detection From PlayTo
+    * Select Source
+    * Online Media
+    * Home Media
+    * PlayTo TV or Add to Queue
+    * Play Here Option
+    * Playing your Queue or Phone/Tablet media
+5. [Troubleshooting PlayTo](#troubleshooting-playto)
+6. [Showbox App and PlayTo integration](#showbox-app-and-playto-integration)
+7. [Device Detection](#device-detection)
+    * [Roku](#roku)
+    * [Chromecast](#chromecast)
+    * [Apple-TV](#apple-tv)
+    * [Samsung](#samsung)
+8. [Support for online channels](#support-for-online-channels)
 
 ##What is PlayTo?
 PlayTo lets you browse and find online and local content and then watch them on any TV or network ready media devices - PlayTo supports UPnP, DLNA, AirPlay, Roku, Chromecast, Google TV devices.
@@ -21,7 +33,7 @@ PlayTo lite is the free version of the application. We recommend you to try Play
  
 ##How to get PlayTo or PlayTo Lite working?
 
-###Tap on the PlayTo Icon:
+###Tap on the PlayTo Icon
 Tap on PlayTo icon to launch the application. If your Android phone/tablet has no WiFi connection available a pop-up will help you connect. </li>
 
 ###Device Detection From PlayTo
