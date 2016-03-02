@@ -1,2 +1,37 @@
 # Welcome to PlayTo Help Documentation
 
+## What is PlayTo?
+PlayTo lets you browse and find online and local content and then watch them on any TV or network ready media devices - PlayTo supports UPnP, DLNA, AirPlay, Roku, Chromecast, Google TV devices.
+
+## How to get PlayTo working?
+
+###Tap on the PlayTo Icon:
+Tap on PlayTo icon to launch the application. If your Android phone/tablet has no WiFi connection available a pop-up will help you connect. </li>
+
+###Device Detection
+After successful WiFi connection the app would search for all the connected devices. If a supported device is found, a notification is displayed and is set as the active device.</li>
+<ul>
+<li>If more than one device is found then click on the PlayTo button at the top right to select the device you want to make active. You can press and hold the device to make the device active always.
+</li>
+<li>If your device is not found, you can add it manually by clicking "Add Device" and then picking the proper device type and specifying the IP address of the device. Note: You can only add Roku, Google TV and Airplay devices using this scheme. Airplay compatible speakers and receivers are not supported by PlayTo.</li>
+<li> If your devices are connected to your network but are not showing up then make sure "UPnP or Multicasting" options are enabled in your router. If your router instead has a "Filter Multicast" then disable it. Please refer your router help for more detailed instructions. Some android devices might have this option as well in Android settings, make sure they are set properly.</li>
+</ul>
+
+###Select Source
+Select the source of content - Online, Home, Device, Queued, or select one of our featured online channel.
+
+###Online Media
+Tap on any of the icons to select the a channel, the application takes you to the channel website in the embedded browser. Browse the site and find the videos you wish to play, once you tap on the video, the application will play the video full screen.
+
+###Home Media
+This option brings up a list of all the media servers in your home network. Browse to server/folder of your choice - tap to play the media.
+
+###PlayTo TV or Add to Queue
+While the audio/video is playing, the application presents two transculent buttons at the top.
+
+###Play Here Option
+While the audio/video is playing on TV you have an option to continue playing on the phone on tablet.
+
+###Playing your Queue or Phone/Tablet media 
+Queued up media files can be played using your TV, XBox or P3 remote.
+
