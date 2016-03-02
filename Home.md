@@ -1,5 +1,15 @@
 # Welcome to PlayTo Help Documentation
 
+##Table of contents
+* [What is PlayTo](#what-is-playto)
+* [Refunds](#refunds)
+* [PlayTo vs PlayTo Lite](#playto-lite-vs-playto)
+* [How to get PlayTo or PlayTo Lite working](#how-to-get-playto-or-playto-lite-working)
+* [Troubleshooting PlayTo](#troubleshooting-playto)
+* [Showbox App and PlayTo integration](#showbox-app-and-playto-integration)
+* [Device Detection](#device-detection)
+* [Support for online channels](#support-for-online-channels)
+
 ##What is PlayTo?
 PlayTo lets you browse and find online and local content and then watch them on any TV or network ready media devices - PlayTo supports UPnP, DLNA, AirPlay, Roku, Chromecast, Google TV devices.
 
@@ -7,7 +17,7 @@ PlayTo lets you browse and find online and local content and then watch them on 
 We do not offer refunds, as there is a PlayTo Lite version before you buy the PlayTo Universal version that lets you test streaming from various channels for 10-minutes. Please do not purchase the app if you're having issues, buying a paid version will not magically make it work.
 
 ##PlayTo Lite vs PlayTo
-PlayTo lite is the free version of the application. We recommend you to try PlayTo lite working before purchasing the premium version. Once purchased, please close the PlayTo Lite application and open the newly installed PlayTo app and enjoy!
+PlayTo lite is the free version of the application. We recommend you to try PlayTo lite working before purchasing the premium version. Once purchased, please uninstall the PlayTo Lite application and open the newly installed PlayTo app and enjoy!
  
 ##How to get PlayTo or PlayTo Lite working?
 
@@ -70,6 +80,8 @@ Follow this thread if you are running into issues -
 ##Device Detection
 If you are facing issues in detecting your media device, please try rebooting your router, media device, and phone. This usually resolves the problem. Make sure UPnP or mutlticast setting is enable in your router settings. Alternatively some router have an option "Filter Multicast" which should be disabled.
 
+If your device is not found automatically then you can add it manually. In the top right corner, you'll see a TV icon, click it and in the ensuing dialog click "Add Device" and then pick the device ip as the media device's and give it a name and add the IP.
+
 ###Roku
 <ol>
 <li>Install our PlayTo channel from [Roku channel](http://www.roku.com/channels#!details/17846/playto) store. </li>
@@ -107,3 +119,6 @@ Apple TV does not support MKV.
 
 ###Samsung
 Make sure in your Samsung setting, Nearyby devices is enabled for all apps. You will have to restart the app one you enable it.
+
+##Support for online channels
+We support any site that supports HTML5 videos. Open the site in your regular browser and Share the page to PlayTo and then stream it your media player or TV.
