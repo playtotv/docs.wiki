@@ -6,7 +6,10 @@ PlayTo lets you browse and find online and local content and then watch them on 
 ##Refunds
 We do not offer refunds, as there is a PlayTo Lite version before you buy the PlayTo Universal version that lets you test streaming from various channels for 10-minutes. Please do not purchase the app if you're having issues, buying a paid version will not magically make it work.
 
-##How to get PlayTo working?
+##PlayTo Lite vs PlayTo
+PlayTo lite is the free version of the application. We recommend you to try PlayTo lite working before purchasing the premium version. Once purchased, please close the PlayTo Lite application and open the newly installed PlayTo app and enjoy!
+ 
+##How to get PlayTo or PlayTo Lite working?
 
 ###Tap on the PlayTo Icon:
 Tap on PlayTo icon to launch the application. If your Android phone/tablet has no WiFi connection available a pop-up will help you connect. </li>
@@ -45,3 +48,21 @@ If you're experiencing issues when using PlayTo, try to follow these few simple 
 <li>Make sure you have no network bottlenecks, such as other devices, that might be slowing your network down.</li>
 <li>Reboot your device, casting location if local and your wireless router.</li>
 </ol>
+
+##Showbox App and PlayTo integration
+Show Box supports casting to MX Player in a proprietary  scheme which prevents others application like PlayTo to play and cast them
+
+###Solution:
+GrowBox is an APK that pretends that it is MX Player, and properly sends along the video url and headers received from Show Box to any app. You can now potentially cast with any supporting casting app again. Download it from [Growbox](http://download.clockworkmod.com/test/GrowBox-release.apk)
+
+
+###Setup
+Uninstall MX Player if you have it installed. GrowBox needs to simulate that app.
+Install the [Growbox](http://download.clockworkmod.com/test/GrowBox-release.apk) APK.
+In Show Box when you pick a video, make sure “External Player” is chosen instead of “Internal Player”
+When you click on Watch Now, you'll once again see a "open with" option and choose PlayTo 
+
+Note that MX Player needs to be uninstalled.
+
+Follow this thread if you are running into issues - 
+[Trouble shooting Growbox.](http://www.reddit.com/r/showbox/comments/2xeiwi/growbox_a_solution_for_not_being_able_to_cast/)
