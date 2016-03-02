@@ -1,9 +1,12 @@
 # Welcome to PlayTo Help Documentation
 
-## What is PlayTo?
+##What is PlayTo?
 PlayTo lets you browse and find online and local content and then watch them on any TV or network ready media devices - PlayTo supports UPnP, DLNA, AirPlay, Roku, Chromecast, Google TV devices.
 
-## How to get PlayTo working?
+##Refunds
+We do not offer refunds, as there is a PlayTo Lite version before you buy the PlayTo Universal version that lets you test streaming from various channels for 10-minutes. Please do not purchase the app if you're having issues, buying a paid version will not magically make it work.
+
+##How to get PlayTo working?
 
 ###Tap on the PlayTo Icon:
 Tap on PlayTo icon to launch the application. If your Android phone/tablet has no WiFi connection available a pop-up will help you connect. </li>
@@ -34,4 +37,3 @@ While the audio/video is playing on TV you have an option to continue playing on
 
 ###Playing your Queue or Phone/Tablet media 
 Queued up media files can be played using your TV, XBox or P3 remote.
-
