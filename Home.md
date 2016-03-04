@@ -5,14 +5,14 @@
 2. [Refunds](#refunds)
 3. [PlayTo vs PlayTo Lite](#playto-lite-vs-playto)
 4. [How to get PlayTo or PlayTo Lite working](#how-to-get-playto-or-playto-lite-working)
-    * Tap on the PlayTo Icon
-    * Device Detection From PlayTo
-    * Select Source
-    * Online Media
-    * Home Media
-    * PlayTo TV or Add to Queue
-    * Play Here Option
-    * Playing your Queue or Phone/Tablet media
+    * [Tap on the PlayTo Icon](#tap-on-the-playto-icon)
+    * [Device Detection From PlayTo](#device-detection-from-playto)
+    * [Select Source](#select-source)
+    * [Online Media](#select-source)
+    * [Home Media](#home-media)
+    * [PlayTo TV or Add to Queue](#playto-tv-or-add-to-queue)
+    * [Play Here Option](#play-here-option)
+    * [Playing your Queue](#playing-your-queue)
 5. [Troubleshooting PlayTo](#troubleshooting-playto)
 6. [Showbox App and PlayTo integration](#showbox-app-and-playto-integration)
 7. [Device Detection](#device-detection)
@@ -60,7 +60,7 @@ While the audio/video is playing, the application presents two transculent butto
 ###Play Here Option
 While the audio/video is playing on TV you have an option to continue playing on the phone on tablet.
 
-###Playing your Queue or Phone/Tablet media 
+###Playing your Queue
 Queued up media files can be played using your TV, XBox or P3 remote.
 
 ##Troubleshooting PlayTo
