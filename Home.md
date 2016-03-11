@@ -69,6 +69,7 @@ If you're experiencing issues when using PlayTo, try to follow these few simple 
 <li>If you have multiple routers on your network, make sure that your Android device and casting destination are connected to the same one.</li>
 <li>Make sure you have no network bottlenecks, such as other devices, that might be slowing your network down.</li>
 <li>Reboot your device, casting location if local and your wireless router.</li>
+<li> Make sure your tablet or phone is not sleeping while you are playing that the moive does not get cutoff. </li>
 </ol>
 
 ##Showbox App and PlayTo integration
