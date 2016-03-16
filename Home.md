@@ -139,7 +139,7 @@ We support any site that supports HTML5 videos. Open the site in your regular br
 
 ##Integration with Windows Share
 Please follow the following steps to view media from a local windows share.
-<ul>
+<ol>
 <li> Download Plex Media Server and run on you PC.</li>
 <li> Configure Plex to scan your the folder where the videos are located (make sure they are in MP4 format).<li>
 <li> Now open PlayTo app on your Android and make sure the desired casting device is selected as the active device in the top right.</li>
@@ -147,4 +147,4 @@ Please follow the following steps to view media from a local windows share.
 <li>Click Plex and navigate to video.</li>
 <li>Click to Play Video.</li>
 <li>Now click the blinking Cast icon and the video will play on your casting device.</li>
-</ul>
+</ol>
