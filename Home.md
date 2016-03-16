@@ -21,6 +21,7 @@
     * [Apple-TV](#apple-tv)
     * [Samsung](#samsung)
 8. [Support for online channels](#support-for-online-channels)
+9. [Integration with Windows Share](#integration-with-windows-share)
 
 ##What is PlayTo?
 PlayTo lets you browse and find online and local content and then watch them on any TV or network ready media devices - PlayTo supports UPnP, DLNA, AirPlay, Roku, Chromecast, Google TV devices.
@@ -135,3 +136,15 @@ Make sure in your Samsung setting, Nearyby devices is enabled for all apps. You 
 
 ##Support for online channels
 We support any site that supports HTML5 videos. Open the site in your regular browser and Share the page to PlayTo and then stream it your media player or TV.
+
+##Integration with Windows Share
+Please follow the following steps to view media from a local windows share.
+<ul>
+<li> Download Plex Media Server and run on you PC.</li>
+<li> Configure Plex to scan your the folder where the videos are located (make sure they are in MP4 format).<li>
+<li> Now open PlayTo app on your Android and make sure the desired casting device is selected as the active device in the top right.</li>
+<li>Browse to Home Media and see Plex being listed.</li>
+<li>Click Plex and navigate to video.</li>
+<li>Click to Play Video.</li>
+<li>Now click the blinking Cast icon and the video will play on your casting device.</li>
+</ul>
