@@ -97,8 +97,9 @@ If you are facing issues in detecting your media device, please try rebooting yo
 If your device is not found automatically then you can add it manually. In the top right corner, you'll see a TV icon, click it and in the ensuing dialog click "Add Device" and then pick the device ip as the media device's and give it a name and add the IP.
 
 ###Roku
+Install our PlayTo channel from [Roku channel store.] 
+(https://channelstore.roku.com/details/17846/playto) 
 <ol>
-<li>Install our PlayTo channel from [Roku channel](https://channelstore.roku.com/details/17846/playto) store. </li>
 <li>Launch PlayTo on your phone/tablet.</li>
 <li>Wait till it finds the Roku device and make sure it is the active device using the top right button.</li>
 <li>Visit any of the online channels, say Youtube.</li>
