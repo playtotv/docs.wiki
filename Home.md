@@ -98,7 +98,7 @@ If your device is not found automatically then you can add it manually. In the t
 
 ###Roku
 <ol>
-<li>Install our PlayTo channel from [Roku channel](http://www.roku.com/channels#!details/17846/playto) store. </li>
+<li>Install our PlayTo channel from [Roku channel](https://channelstore.roku.com/details/17846/playto) store. </li>
 <li>Launch PlayTo on your phone/tablet.</li>
 <li>Wait till it finds the Roku device and make sure it is the active device using the top right button.</li>
 <li>Visit any of the online channels, say Youtube.</li>
