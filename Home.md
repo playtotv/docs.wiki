@@ -20,6 +20,7 @@
     * [Chromecast](#chromecast)
     * [Apple-TV](#apple-tv)
     * [Samsung](#samsung)
+    * [SonyTV](#sony)
 8. [Support for online channels](#support-for-online-channels)
 9. [Integration with Windows Share](#integration-with-windows-share)
 
@@ -134,6 +135,17 @@ Apple TV does not support MKV.
 
 ###Samsung
 Make sure in your Samsung setting, Nearyby devices is enabled for all apps. You will have to restart the app one you enable it.
+
+###Sony
+Please make sure you have the following settings enabled
+<ol>
+<li>Settings--->Network--->Home Network Setup --->Remote Device/Renderer (Click on it)</li>
+<li>Goto Remote Device/Renderer, this should be ON</li>
+<li>Goto Renderer access control, this should be ALLOW</li>
+<li>Goto Render Options --->Auto Access Permission, this should be ALLOW</li>
+</ol>
+More detailed explanation from [Sony Website] (http://docs.esupport.sony.com/imanual/NA/EN/hx750/c_nwset_on.html).
+
 
 ##Support for online channels
 We support any site that supports HTML5 videos. Open the site in your regular browser and Share the page to PlayTo and then stream it your media player or TV.
