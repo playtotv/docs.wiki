@@ -144,8 +144,8 @@ Please make sure you have the following settings enabled
 <li>Goto Renderer access control, this should be ALLOW</li>
 <li>Goto Render Options --->Auto Access Permission, this should be ALLOW</li>
 </ol>
-More detailed explanation from [Sony Website] (http://docs.esupport.sony.com/imanual/NA/EN/hx750/c_nwset_on.html).
 
+More detailed explanation from [SonyWebsite.](http://docs.esupport.sony.com/imanual/NA/EN/hx750/c_nwset_on.html)
 
 ## Support for online channels
 We support any site that supports HTML5 videos. Open the site in your regular browser and Share the page to PlayTo and then stream it your media player or TV.
