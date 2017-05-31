@@ -165,9 +165,11 @@ Please follow the following steps to view media from a local windows share.
 
 ## Integration with Kodi
 Please follow the following steps to integration PlayTo Roku & NowTV app with Kodi.
-<ol>
-<li> Make sure you have downloaded [PlayTo Roku](https://play.google.com/store/apps/details?id=com.dayglows.vivid.lite.roku&hl=en)
-<li> Download [ES File Explorer File Manager](https://play.google.com/store/apps/details?id=com.estrongs.android.pop&hl=en)
-<li> Download the PlayerFactoryCore.xml file on to your phone. 
 
-</ol>
+Make sure you have downloaded [PlayTo Roku](https://play.google.com/store/apps/details?id=com.dayglows.vivid.lite.roku&hl=en)
+
+Download [ES FileExplorer File Manager](https://play.google.com/store/apps/details?id=com.estrongs.android.pop&hl=en)
+
+Download the [PlayerFactoryCore.xml](https://drive.google.com/file/d/0B69Ad0_xCtMsckh4Q1hQWHljSUU/view?usp=sharing) file on to your phone. 
+
+Open ES File Explorer ![File Explorer](https://drive.google.com/file/d/0B69Ad0_xCtMsUXlHd1V2UzdjSVU/view?usp=sharing)
