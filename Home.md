@@ -23,6 +23,7 @@
     * [SonyTV](#sony)
 8. [Support for online channels](#support-for-online-channels)
 9. [Integration with Windows Share](#integration-with-windows-share)
+10. [Integration with Kodi](#integration-with-kodi)
 
 ## What is PlayTo?
 PlayTo lets you browse and find online and local content and then watch them on any TV or network ready media devices - PlayTo supports UPnP, DLNA, AirPlay, Roku, Chromecast, Google TV devices.
@@ -160,4 +161,13 @@ Please follow the following steps to view media from a local windows share.
 <li>Click Plex and navigate to video.</li>
 <li>Click to Play Video.</li>
 <li>Now click the blinking Cast icon and the video will play on your casting device.</li>
+</ol>
+
+## Integration with Kodi
+Please follow the following steps to integration PlayTo Roku & NowTV app with Kodi.
+<ol>
+<li> Make sure you have downloaded [PlayTo Roku](https://play.google.com/store/apps/details?id=com.dayglows.vivid.lite.roku&hl=en)
+<li> Download [ES File Explorer File Manager](https://play.google.com/store/apps/details?id=com.estrongs.android.pop&hl=en)
+<li> Download the PlayerFactoryCore.xml file on to your phone. 
+
 </ol>
