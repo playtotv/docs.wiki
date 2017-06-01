@@ -198,7 +198,7 @@ Please follow the following steps to integration PlayTo Roku & NowTV app with Ko
 
 #### Open the data folder, and proceed to org.xbmc.kodi -> files -> .kodi -> userdata
 
-![Data](http://drive.google.com/uc?export=view&id=0B69Ad0_xCtMsUWlaMmNJWmJJZ1)
+![Data](http://drive.google.com/uc?export=view&id=0B69Ad0_xCtMsUWlaMmNJWmJJZ1U)
 
 ####  Click the paste icon to paste the playercorefactory.xml to the userdata folder
 
