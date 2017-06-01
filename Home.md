@@ -166,10 +166,43 @@ Please follow the following steps to view media from a local windows share.
 ## Integration with Kodi
 Please follow the following steps to integration PlayTo Roku & NowTV app with Kodi.
 
-Make sure you have downloaded [PlayTo Roku](https://play.google.com/store/apps/details?id=com.dayglows.vivid.lite.roku&hl=en)
+#### Make sure you have downloaded [PlayTo Roku](https://play.google.com/store/apps/details?id=com.dayglows.vivid.lite.roku&hl=en)
 
-Download [ES FileExplorer File Manager](https://play.google.com/store/apps/details?id=com.estrongs.android.pop&hl=en)
+#### Download [ES FileExplorer File Manager](https://play.google.com/store/apps/details?id=com.estrongs.android.pop&hl=en)
 
-Download the [PlayerFactoryCore.xml](https://drive.google.com/file/d/0B69Ad0_xCtMsckh4Q1hQWHljSUU/view?usp=sharing) file on to your phone. 
+#### Download the [PlayerFactoryCore.xml](https://drive.google.com/file/d/0B69Ad0_xCtMsckh4Q1hQWHljSUU/view?usp=sharing) file on to your phone. 
 
-Open ES File Explorer ![File Explorer](https://drive.google.com/file/d/0B69Ad0_xCtMsUXlHd1V2UzdjSVU/view?usp=sharing)
+#### Open ES File Explorer 
+
+![File Explorer](http://drive.google.com/uc?export=view&id=0B69Ad0_xCtMsUXlHd1V2UzdjSVU)
+
+#### Pull the left menu and click on Settings
+
+![Left Menu](http://drive.google.com/uc?export=view&id=0B69Ad0_xCtMsYXBnZUNhblJ4ekE)
+
+#### In Settings make sure ‘Show hidden files’ is checked
+
+![Hidden Files](http://drive.google.com/uc?export=view&id=0B69Ad0_xCtMsTDROci1CZmpYXzQ)
+
+#### Open the explorer and go to Local -> Device -> sdcard -> Download directory
+
+![Download Dir](http://drive.google.com/uc?export=view&id=0B69Ad0_xCtMsZEFtVTJiYWNGS28)
+
+#### Long press on playercorefactory.xml and click copy icon
+
+![Xml](http://drive.google.com/uc?export=view&id=0B69Ad0_xCtMscHp4N1paTDMtOGM)
+
+#### Go to the explorer and open the ‘Android’ folder
+
+![Andriod](http://drive.google.com/uc?export=view&id=0B69Ad0_xCtMsSXZJbmstcGs5OUk)
+
+#### Open the data folder, and proceed to org.xbmc.kodi -> files -> .kodi -> userdata
+
+![Data](http://drive.google.com/uc?export=view&id=0B69Ad0_xCtMsUWlaMmNJWmJJZ1)
+
+####  Click the paste icon to paste the playercorefactory.xml to the userdata folder
+
+#### Play a video in Kodi and PlayTo Roku app should launch
+
+Enjoy casting the video from Kodi to your casting device with PlayTo.
+
