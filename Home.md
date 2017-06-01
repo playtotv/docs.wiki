@@ -170,7 +170,7 @@ Please follow the following steps to integration PlayTo Roku & NowTV app with Ko
 
 #### Download [ES FileExplorer File Manager](https://play.google.com/store/apps/details?id=com.estrongs.android.pop&hl=en)
 
-#### Download the [PlayerFactoryCore.xml](https://drive.google.com/file/d/0B69Ad0_xCtMsckh4Q1hQWHljSUU/view?usp=sharing) file on to your phone. 
+#### Download the [PlayerFactoryCore.xml](http://drive.google.com/uc?export=view&id=0B69Ad0_xCtMsckh4Q1hQWHljSUU) file on to your phone. 
 
 #### Open ES File Explorer 
 
